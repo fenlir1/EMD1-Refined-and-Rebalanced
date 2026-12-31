@@ -7,7 +7,7 @@ Two unofficial patches for the US version of Etrian Mystery Dungeon (Nintendo 3D
 - **EMD Refined** fixes bugs of the original game, corrects wrong descriptions and gives your party better behavior, adapted from Etrian Mystery Dungeon 2. It keeps the original balance.
 - **EMD Rebalanced** has everything in Refined, plus balance improvements based on Etrian Mystery Dungeon 2.
 
-**v1.0 has only been tested in an emulator so far. An earlier test build of Refined starts and runs on a real New 3DS.** Please back up your save first. Reports are very welcome.
+**v1.0 runs on a real 3DS, tried by the project lead, but most of the testing was done in an emulator.** Please back up your save first. Reports are very welcome.
 
 ## Screenshots
 
